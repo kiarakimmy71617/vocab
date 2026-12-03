@@ -5,6 +5,6 @@
  "fields": [["반", "김민결T 예비고1반"]],
  "groups": [
   {"data": "yebigo1-2026-csat", "group": "수능대비 단어장 · 단어·연어 3,315개", "title": "수능대비", "id_prefix": "yebigo1-2026-csat",
-   "set_size": 100, "batch": 20, "note": "수능대비 단어장 번호 순서 그대로", "active": true}
+   "set_size": 50, "batch": 20, "note": "수능대비 단어장 번호 순서 그대로", "active": true}
  ]
 }
